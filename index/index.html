@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids Planet Nursery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .float-animation { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0% {transform: translateY(0);} 50% {transform: translateY(-15px);} 100% {transform: translateY(0);} }
+    .bounce-animation { animation: bounce 3s infinite alternate; }
+    @keyframes bounce { 0% { transform: translateY(0);} 100% {transform: translateY(-10px);} }
+    .fade-in { opacity: 0; transform: translateY(20px); animation: fadeInUp 1s forwards; }
+    @keyframes fadeInUp { to { opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-sky-100 via-pink-100 to-white text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="flex justify-between items-center p-6 bg-white shadow-lg sticky top-0 z-50">
+    <img src="F:\kids planet\index\logo.png" alt="Kids Planet Logo" class="h-16 float-animation">
+    <nav class="space-x-6 font-semibold text-lg">
+      <a href="#home" class="hover:text-sky-500">Home</a>
+      <a href="#about" class="hover:text-sky-500">About</a>
+      <a href="#activities" class="hover:text-sky-500">Activities</a>
+      <a href="#gallery" class="hover:text-sky-500">Gallery</a>
+      <a href="#visit" class="hover:text-sky-500">Visit</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="text-center py-24 relative overflow-hidden">
+    <div class="absolute top-10 left-10 w-10 h-10 bg-yellow-300 rounded-full bounce-animation"></div>
+    <div class="absolute top-32 right-16 w-8 h-8 bg-pink-400 rounded-full bounce-animation"></div>
+    <img src="F:\kids planet\index\logo.png" alt="Kids Planet Logo" class="mx-auto h-40 mb-6 float-animation"/>
+    <h1 class="text-4xl md:text-5xl font-extrabold text-sky-600 mb-4">Welcome to Kids Planet</h1>
+    <p class="text-xl text-gray-600 mb-6">Where Learning Meets Fun!</p>
+    <a href="#visit" class="px-8 py-3 bg-gradient-to-r from-pink-400 to-sky-500 text-white rounded-full text-lg hover:opacity-90 shadow-lg transition">Discover More</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 max-w-5xl mx-auto px-6 fade-in">
+    <h2 class="text-3xl font-bold text-center text-sky-600 mb-6">About Us</h2>
+    <p class="text-lg text-gray-700 text-center leading-relaxed">
+      At Kids Planet, we believe that every child is a star. Our nurturing environment encourages creativity,
+      exploration, and joyful learning for children to discover their full potential.
+    </p>
+  </section>
+
+  <!-- Activities Section -->
+  <section id="activities" class="py-20 bg-sky-50 relative overflow-hidden fade-in">
+    <div class="absolute top-5 left-5 w-8 h-8 bg-yellow-200 rounded-full float-animation"></div>
+    <div class="absolute bottom-10 right-10 w-12 h-12 bg-pink-200 rounded-full float-animation"></div>
+    <h2 class="text-3xl font-bold text-center text-sky-600 mb-10">Our Activities</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+        <h3 class="text-xl font-bold mb-2">Creative Arts</h3>
+        <p>Free drawing, painting, and fun craft projects to boost creativity.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+        <h3 class="text-xl font-bold mb-2">Sensory Play</h3>
+        <p>Engaging sensory activities to stimulate curiosity and learning.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+        <h3 class="text-xl font-bold mb-2">Outdoor Fun</h3>
+        <p>Safe and joyful outdoor games to develop motor skills and teamwork.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-20 fade-in">
+    <h2 class="text-3xl font-bold text-center text-sky-600 mb-10">Gallery</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-6xl mx-auto px-6">
+      <div class="bg-gray-200 h-40 rounded-xl hover:scale-105 transition-transform"><img src="F:\kids planet\index\1111 (1).jpeg" alt=""></div>
+      <div class="bg-gray-200 h-40 rounded-xl hover:scale-105 transition-transform"><img src="F:\kids planet\index\2222.jpeg" alt=""></div>
+      <div class="bg-gray-200 h-40 rounded-xl hover:scale-105 transition-transform"><img src="F:\kids planet\index\2222.jpeg" alt=""></div>
+      <div class="bg-gray-200 h-40 rounded-xl hover:scale-105 transition-transform"><img src="F:\kids planet\index\2222.jpeg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Visit Section -->
+  <section id="visit" class="py-20 bg-sky-50 fade-in">
+    <h2 class="text-3xl font-bold text-center text-sky-600 mb-10">Plan Your Visit</h2>
+    <div class="max-w-3xl mx-auto px-6 text-center text-lg text-gray-700">
+      <p class="mb-6">We welcome families to visit our nursery and explore the fun, colorful, and inspiring environment at Kids Planet. See our classrooms, play areas, and creative spaces in person!</p>
+      <div class="space-y-2 text-gray-600">
+        <p><strong>Address:</strong> 108 Gardenia heights 3 , Cairo, Egypt</p>
+        <p><strong>Opening Hours:</strong> Sun - Thu | 8:00 AM - 3:00 PM</p>
+        <p><strong>Phone:</strong> +20 15 51259400</p>
+        <p><strong>Email:</strong> @kidsplanet.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm bg-gradient-to-r from-sky-100 to-pink-100">
+    © 2025 Kids Planet. All Rights Reserved.
+  </footer>
+</body>
+</html>
